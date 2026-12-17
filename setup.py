@@ -6,7 +6,7 @@ package_name = 'sensor_health_monitor'
 
 setup(
     name=package_name,
-    version='0.0.0',
+    version='1.0.0',
     packages=find_packages(exclude=['test']),
     data_files=[
     (
@@ -26,7 +26,7 @@ setup(
     zip_safe=True,
     maintainer='reyan',
     maintainer_email='reyyanunal18@gmail.com',
-    description='TODO: Package description',
+    description='ROS 2 based fault-tolerant autonomous patrol robot with sensor health monitoring.',
     license='TODO: License declaration',
     extras_require={
         'test': [

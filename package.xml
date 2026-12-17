@@ -2,8 +2,8 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>sensor_health_monitor</name>
-  <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <version>1.0.0</version>
+<description>ROS 2 based fault-tolerant autonomous patrol robot with sensor health monitoring.</description>
   <maintainer email="reyyanunal18@gmail.com">reyan</maintainer>
   <license>TODO: License declaration</license>
 
@@ -11,7 +11,7 @@
   <depend>sensor_msgs</depend>
   <depend>geometry_msgs</depend>
   <depend>std_msgs</depend>
-  
+
   <exec_depend>launch</exec_depend>
   <exec_depend>launch_ros</exec_depend>
   <exec_depend>rcl_interfaces</exec_depend>
