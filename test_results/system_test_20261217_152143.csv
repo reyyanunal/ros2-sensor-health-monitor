@@ -1,0 +1,8 @@
+test_id,test_name,expected_sensor,actual_sensor,expected_state,actual_state,expected_speed,actual_speed,response_time_ms,result
+T01,Normal operation,NORMAL,NORMAL,NORMAL,NORMAL,0.4,0.4,99.67,PASS
+T02,Noise detection,NOISE,NOISE,WARNING,WARNING,0.15,0.15,200.17,PASS
+T03,Spike detection,SPIKE,SPIKE,FAULT,FAULT,0.0,0.0,201.95,PASS
+T04,Frozen sensor detection,FROZEN,FROZEN,FAULT,FAULT,0.0,0.0,598.29,PASS
+T05,Sensor dropout,DROPOUT,DROPOUT,FAULT,FAULT,0.0,0.0,503.85,PASS
+T06,Recovery mechanism,NORMAL,NORMAL,RECOVERY,RECOVERY,0.0,0.0,198.1,PASS
+T07,Normal speed restoration,NORMAL,NORMAL,NORMAL,NORMAL,0.4,0.4,1997.93,PASS
