@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'virtual_lidar = sensor_health_monitor.virtual_lidar:main',
         ],
     },
 )
