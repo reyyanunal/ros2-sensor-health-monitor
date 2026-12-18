@@ -132,7 +132,7 @@ class GazeboFaultDetector(Node):
         # Analiz icin yeterli veri yoksa
         if len(differences) < self.min_neighbors:
 
-            self.set_status('INSUFFICIENT_DATA')
+            self.set_status('NORMAL')
             return
 
         # Yerel sapmalarin medyanini hesapla
