@@ -39,6 +39,7 @@ setup(
         'fault_detector = sensor_health_monitor.fault_detector:main',
         'safety_controller = sensor_health_monitor.safety_controller:main',
         'patrol_dashboard = sensor_health_monitor.patrol_dashboard:main',
+        'fault_injector = sensor_health_monitor.fault_injector:main',
     ],
 },
 )
