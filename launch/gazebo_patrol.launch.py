@@ -74,6 +74,12 @@ def generate_launch_description():
         name='gazebo_patrol_controller',
         output='screen'
     )
+    dashboard = Node(
+        package='sensor_health_monitor',
+        executable='patrol_dashboard',
+        name='patrol_dashboard',
+        output='screen'
+    )
 
     return LaunchDescription([
         gazebo,
@@ -81,5 +87,6 @@ def generate_launch_description():
         fault_injector,
         gazebo_detector,
         safety_controller,
-        patrol_controller
+        patrol_controller,
+        dashboard
     ])
