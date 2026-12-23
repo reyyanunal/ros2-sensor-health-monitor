@@ -21,6 +21,10 @@ setup(
         os.path.join('share', package_name, 'launch'),
         glob('launch/*.launch.py')
     ),
+    (
+        os.path.join('share', package_name, 'worlds'),
+        glob('worlds/*.sdf')
+    ),
 ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -39,6 +43,9 @@ setup(
         'fault_detector = sensor_health_monitor.fault_detector:main',
         'safety_controller = sensor_health_monitor.safety_controller:main',
         'patrol_dashboard = sensor_health_monitor.patrol_dashboard:main',
+        'fault_injector = sensor_health_monitor.fault_injector:main',
+        'gazebo_fault_detector = sensor_health_monitor.gazebo_fault_detector:main',
+        'gazebo_patrol_controller = sensor_health_monitor.gazebo_patrol_controller:main',
     ],
 },
 )

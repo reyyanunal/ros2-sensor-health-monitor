@@ -6,3 +6,4 @@ log/
 .pytest_cache/
 .vscode/
 .venv/
+sensor_health_monitor/patrol_dashboard_backup.py
