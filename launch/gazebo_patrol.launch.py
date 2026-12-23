@@ -1,14 +1,18 @@
 from launch import LaunchDescription
 from launch.actions import ExecuteProcess
 from launch_ros.actions import Node
+import os
+from ament_index_python.packages import get_package_share_directory
 
 
 def generate_launch_description():
+    package_share = get_package_share_directory('sensor_health_monitor')
+    world_path = os.path.join(package_share, 'worlds', 'visualize_lidar.sdf')
 
     gazebo = ExecuteProcess(
         cmd=[
             'ign', 'gazebo', '-r',
-            'visualize_lidar.sdf'
+            world_path,
         ],
         output='screen'
     )
